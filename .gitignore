@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+*.pyc
+*.db
+*.zip
+*.xlsx
+*.hyper
+*.twbx
+dataset/*
+!dataset/README.md
